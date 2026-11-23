@@ -1,3 +1,5 @@
+<img width="1280" height="640" alt="groundhog-cover" src="https://github.com/user-attachments/assets/8eef28b3-110b-4f8d-8884-7f4585f3319d" />
+
 # Groundhog
 
 Declarative recurring Eloquent models backed by RFC 5545 rules.
